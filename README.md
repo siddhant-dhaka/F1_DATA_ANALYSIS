@@ -106,14 +106,6 @@ This project helped solidify key skills in the end-to-end data analysis pipeline
 - **Storytelling:** combining visuals and insights to explain patterns clearly
 - **Technical fluency:** integrating multiple tools (Python, SQL, Power BI) into a single workflow
 
-## 👤 About Me
-
-**Joaquín Ferrer**  
-Industrial Engineer · Data Analyst · Power BI · SQL
-
-- 🔗 [LinkedIn](https://linkedin.com/in/joaquin-ferrer)
-- 📘 [Notion Portfolio](https://notion.so/joaquin-ferrer)
-- 💻 [GitHub](https://github.com/joaquin-ferrer)
 
 ## 📌 Notes
 
